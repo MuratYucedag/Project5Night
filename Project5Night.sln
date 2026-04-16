@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project5Night.WebApi", "Project5Night.WebApi\Project5Night.WebApi.csproj", "{F0784BBD-7A25-45FC-BAA9-50328079D61C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Project5Night.WebUI", "Project5Night.WebUI\Project5Night.WebUI.csproj", "{8781172F-B33E-4041-BC8E-E2E4F695D679}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F0784BBD-7A25-45FC-BAA9-50328079D61C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F0784BBD-7A25-45FC-BAA9-50328079D61C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F0784BBD-7A25-45FC-BAA9-50328079D61C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F0784BBD-7A25-45FC-BAA9-50328079D61C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8781172F-B33E-4041-BC8E-E2E4F695D679}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8781172F-B33E-4041-BC8E-E2E4F695D679}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8781172F-B33E-4041-BC8E-E2E4F695D679}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8781172F-B33E-4041-BC8E-E2E4F695D679}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {84736AA0-14CE-4394-8875-F2FF82C908B6}
+	EndGlobalSection
+EndGlobal
